@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Models
+*.pkl
+
+# Dataset (do not include in repo)
+phishing_email.csv
+cleaned_dataset.csv
+
+# Git metadata
+.git/
+
+*.csv
